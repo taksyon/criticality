@@ -287,6 +287,11 @@
             }
         },
         {
+            "name": "Number prefixes and suffixes",
+            "scope": ["keyword.other.unit", "keyword.other.suffix.literal"],
+            "settings": { "foreground": "#e6edf3" }
+        },
+        {
             "name": "Doc comment tags",
             "scope": [
                 "comment.block.documentation storage.type",
@@ -307,11 +312,13 @@
                 "storage",
                 "storage.type",
                 "storage.modifier",
-                "keyword.other.unit",
                 "variable.language.this",
                 "variable.language.self",
                 "variable.language.super",
                 "constant.language.boolean",
+                "constant.language.bool",
+                "constant.language.true",
+                "constant.language.false",
                 "constant.language.null",
                 "constant.language.nullptr",
                 "storage.type.primitive",
