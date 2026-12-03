@@ -1,0 +1,22 @@
+{
+    "name": "criticality-theme",
+    "displayName": "Criticality",
+    "description": "Void black, hard reds, brushed steel, and ice-blue data readouts",
+    "version": "2.1.0",
+    "publisher": "taksyon",
+    "engines": {
+        "vscode": "^1.70.0"
+    },
+    "categories": [
+        "Themes"
+    ],
+    "contributes": {
+        "themes": [
+            {
+                "label": "Criticality",
+                "uiTheme": "vs-dark",
+                "path": "./themes/criticality-theme.json"
+            }
+        ]
+    }
+}
