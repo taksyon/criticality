@@ -5,19 +5,19 @@
 
 Void black, brushed steel, hard red keywords and ice-blue strings. A dark VS Code theme.
 
-![Criticality overview](/images/criticality-hero-shot.png)
+![Criticality overview](https://raw.githubusercontent.com/taksyon/criticality/main/images/criticality-hero-shot.png)
 
 ## Screenshots
 
-![C++ in Criticality](./images/preprocessor_directives.png)
+![C++ in Criticality](https://raw.githubusercontent.com/taksyon/criticality/main/images/preprocessor_directives.png)
 
-![C++ in Criticality](./images/numbers_strings_enums_concepts.png)
+![C++ in Criticality](https://raw.githubusercontent.com/taksyon/criticality/main/images/numbers_strings_enums_concepts.png)
 
-![C++ in Criticality](./images/templates_structs_classes.png)
+![C++ in Criticality](https://raw.githubusercontent.com/taksyon/criticality/main/images/templates_structs_classes.png)
 
-![C++ in Criticality](./images/crit_1.png)
+![C++ in Criticality](https://raw.githubusercontent.com/taksyon/criticality/main/images/crit_1.png)
 
-![C++ in Criticality](./images/crit_2.png)
+![C++ in Criticality](https://raw.githubusercontent.com/taksyon/criticality/main/images/crit_2.png)
 
 ## Installation
 
