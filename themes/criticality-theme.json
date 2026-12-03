@@ -41,7 +41,7 @@
         "editor.foldBackground": "#0c0c0cb4",
         "editorLineNumber.foreground": "#484f58",
         "editorLineNumber.activeForeground": "#f9f9f7",
-        "editorIndentGuide.background1": "#21262d",
+        "editorIndentGuide.background1": "#000000",
         "editorIndentGuide.activeBackground1": "#ff474c60",
         "editorWhitespace.foreground": "#30363d",
         "editorRuler.foreground": "#21262d",
