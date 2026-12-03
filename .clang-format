@@ -1,0 +1,80 @@
+# Sharp/compact formatting
+# ========================
+
+BasedOnStyle: LLVM
+Language: Cpp
+
+# indentation
+IndentWidth: 4
+TabWidth: 4
+UseTab: Never
+
+# braces & short things on one line
+BreakBeforeBraces: Attach
+BreakAdjacentStringLiterals: true
+# BreakAfterOpenBracketBracedList: true
+BreakConstructorInitializers: BeforeColon
+BreakStringLiterals: true
+InsertBraces: true
+AllowShortBlocksOnASingleLine: Always
+AllowShortFunctionsOnASingleLine: None
+AllowShortCaseExpressionOnASingleLine: true
+AllowShortCaseLabelsOnASingleLine: true
+AllowShortIfStatementsOnASingleLine: true
+AllowShortLoopsOnASingleLine: true
+AllowShortCompoundRequirementOnASingleLine: true
+AllowShortEnumsOnASingleLine: true
+AllowShortLambdasOnASingleLine: All
+CompactNamespaces: true
+
+# functions: return type on its own line, then name(params) {
+# BreakAfterReturnType: AllDefinitions
+
+# only 2 lines allowed
+MaxEmptyLinesToKeep: 2
+
+# spacing
+SpaceBeforeParens: ControlStatements
+SpacesInParentheses: false
+SpacesInSquareBrackets: false
+SpaceAfterCStyleCast: false
+SpaceBeforeAssignmentOperators: true
+
+# pointers
+PointerAlignment: Left
+ReferenceAlignment: Left
+
+# line breaking / packing
+ColumnLimit: 80 # set to 0 for "never wrap"
+BinPackArguments: true
+BinPackParameters: OnePerLine
+PackConstructorInitializers: NextLineOnly
+
+# alignment (keep diffs small, layout compact)
+AlignConsecutiveAssignments: AcrossEmptyLinesAndComments
+AlignConsecutiveDeclarations: true
+AlignAfterOpenBracket: true
+AlignArrayOfStructures: Right
+# AlignConsecutiveShortCaseStatements: true
+AlignConsecutiveShortCaseStatements:
+    Enabled: true
+    AcrossEmptyLines: true
+    AcrossComments: true
+    AlignCaseColons: true
+AlignEscapedNewlines: Right
+AlignOperands: Align
+AlignTrailingComments:
+    Kind: Always
+    OverEmptyLines: 2
+
+# includes
+SortIncludes: true
+IncludeBlocks: Regroup
+
+# comments
+ReflowComments: Always
+SpacesBeforeTrailingComments: 1
+
+# misc
+Cpp11BracedListStyle: true
+FixNamespaceComments: true

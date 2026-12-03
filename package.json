@@ -2,13 +2,39 @@
     "name": "criticality-theme",
     "displayName": "Criticality",
     "description": "Void black, hard reds, brushed steel, and ice-blue data readouts",
-    "version": "2.1.0",
+    "version": "1.0.0",
     "publisher": "taksyon",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/taksyon/criticality"
+    },
+    "license": "MIT",
     "engines": {
         "vscode": "^1.70.0"
     },
     "categories": [
         "Themes"
+    ],
+    "keywords": [
+        "theme",
+        "dark",
+        "dark theme",
+        "color theme",
+        "black",
+        "oled",
+        "amoled",
+        "red",
+        "red accent",
+        "monochrome",
+        "mono",
+        "minimal",
+        "easy",
+        "industrial",
+        "cyberpunk",
+        "cyber",
+        "steel",
+        "c++",
+        "rust"
     ],
     "contributes": {
         "themes": [
@@ -18,5 +44,10 @@
                 "path": "./themes/criticality-theme.json"
             }
         ]
+    },
+    "icon": "images/crit-128.png",
+    "galleryBanner": {
+        "color": "#050505",
+        "theme": "dark"
     }
 }
