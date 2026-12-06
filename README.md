@@ -3,21 +3,21 @@
 
 # Criticality
 
-Void black, brushed steel, hard red keywords and ice-blue strings. A dark VS Code theme.
+A color theme with a nuclear reactor vibe.
+
+## In color
+
+![Criticality overview](https://raw.githubusercontent.com/taksyon/criticality/main/images/criticality-color-hero.png)
+
+## In monochrome with red accent
 
 ![Criticality overview](https://raw.githubusercontent.com/taksyon/criticality/main/images/criticality-hero-shot.png)
 
 ## Screenshots
 
-![C++ in Criticality](https://raw.githubusercontent.com/taksyon/criticality/main/images/preprocessor_directives.png)
+![C++ in Criticality](https://raw.githubusercontent.com/taksyon/criticality/main/images/crit-color.png)
 
-![C++ in Criticality](https://raw.githubusercontent.com/taksyon/criticality/main/images/numbers_strings_enums_concepts.png)
-
-![C++ in Criticality](https://raw.githubusercontent.com/taksyon/criticality/main/images/templates_structs_classes.png)
-
-![C++ in Criticality](https://raw.githubusercontent.com/taksyon/criticality/main/images/crit_1.png)
-
-![C++ in Criticality](https://raw.githubusercontent.com/taksyon/criticality/main/images/crit_2.png)
+![C++ in Criticality](https://raw.githubusercontent.com/taksyon/criticality/main/images/crit-color-1.png)
 
 ## Installation
 
@@ -31,6 +31,8 @@ code --install-extension taksyon.criticality-theme
 
 ## Palette
 
+Both variants share the same base:
+
 | Role                    | Hex       |
 | ----------------------- | --------- |
 | Background              | `#050505` |
@@ -39,6 +41,19 @@ code --install-extension taksyon.criticality-theme
 | Strings                 | `#afd6ff` |
 | Brushed steel (borders) | `#30363d` |
 | Comments                | `#6e7681` |
+
+**Criticality Color** adds:
+
+| Name            | Hex       | Used for                                       |
+| --------------- | --------- | ---------------------------------------------- |
+| Control-rod red | `#cc3a3e` | Preprocessor directives, doc comment tags      |
+| Cherenkov blue  | `#6c8cff` | Links, info, git renamed                       |
+| Coolant teal    | `#4fd8c4` | Functions, methods, JSON/YAML keys             |
+| Hazard amber    | `#ffb547` | Types, classes, warnings, git modified         |
+| Ion violet      | `#b48cff` | Numbers, constants, enum members, type params  |
+| Uranium glass   | `#a3e635` | Escapes, regex, format specifiers, git added   |
+| Decay orange    | `#ff8f4a` | Macros, attributes, decorators, git conflicts  |
+| Brass           | `#c9a36b` | Namespaces, Rust lifetimes                     |
 
 <!-- Update this table if you change any colors -->
 

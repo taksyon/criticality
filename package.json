@@ -42,6 +42,11 @@
                 "label": "Criticality",
                 "uiTheme": "vs-dark",
                 "path": "./themes/criticality-theme.json"
+            },
+            {
+                "label": "Criticality Color",
+                "uiTheme": "vs-dark",
+                "path": "./themes/criticality-color-theme.json"
             }
         ]
     },
