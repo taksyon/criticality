@@ -2,7 +2,7 @@
     "name": "criticality-theme",
     "displayName": "Criticality",
     "description": "Void black, hard reds, brushed steel, and ice-blue data readouts",
-    "version": "1.0.2",
+    "version": "1.1.0",
     "publisher": "taksyon",
     "repository": {
         "type": "git",
