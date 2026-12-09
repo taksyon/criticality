@@ -1,7 +1,7 @@
 {
     "name": "criticality-theme",
     "displayName": "Criticality",
-    "description": "Void black, hard reds, brushed steel, and ice-blue data readouts",
+    "description": "The reactor is critical! A radioactive dark theme for VS Code.",
     "version": "1.1.1",
     "publisher": "taksyon",
     "repository": {
@@ -30,6 +30,7 @@
         "minimal",
         "easy",
         "industrial",
+        "radioactive",
         "cyberpunk",
         "cyber",
         "steel",
