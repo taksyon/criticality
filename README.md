@@ -38,7 +38,7 @@ Both variants share the same base:
 | Background              | `#050505` |
 | Foreground              | `#c9d1d9` |
 | Accent red              | `#ff474c` |
-| Strings                 | `#afd6ff` |
+| Strings (base variant)  | `#afd6ff` |
 | Brushed steel (borders) | `#30363d` |
 | Comments                | `#6e7681` |
 
@@ -54,6 +54,7 @@ Both variants share the same base:
 | Uranium glass   | `#a3e635` | Escapes, regex, format specifiers, git added   |
 | Decay orange    | `#ff8f4a` | Macros, attributes, decorators, git conflicts  |
 | Brass           | `#c9a36b` | Namespaces, Rust lifetimes                     |
+| Yellowcake      | `#e6d49a` | Strings, Markdown code (replaces `#afd6ff`)    |
 
 <!-- Update this table if you change any colors -->
 
