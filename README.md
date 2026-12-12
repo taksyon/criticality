@@ -5,13 +5,13 @@
 
 A color theme with a nuclear reactor vibe.
 
-## In color
+## Criticality Color
 
-![Criticality overview](https://raw.githubusercontent.com/taksyon/criticality/main/images/criticality-color-hero.png)
+![Criticality Color overview](https://raw.githubusercontent.com/taksyon/criticality/main/images/criticality-color-hero.png)
 
-## In monochrome with red accent
+## Criticality Mono Red
 
-![Criticality overview](https://raw.githubusercontent.com/taksyon/criticality/main/images/criticality-hero-shot.png)
+![Criticality Mono Red overview](https://raw.githubusercontent.com/taksyon/criticality/main/images/criticality-hero-shot.png)
 
 ## Screenshots
 
@@ -38,7 +38,7 @@ Both variants share the same base:
 | Background              | `#050505` |
 | Foreground              | `#c9d1d9` |
 | Accent red              | `#ff474c` |
-| Strings (base variant)  | `#afd6ff` |
+| Strings (Mono Red)      | `#afd6ff` |
 | Brushed steel (borders) | `#30363d` |
 | Comments                | `#6e7681` |
 
