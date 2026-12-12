@@ -40,14 +40,19 @@
     "contributes": {
         "themes": [
             {
-                "label": "Criticality",
+                "label": "Criticality Mono Red",
                 "uiTheme": "vs-dark",
-                "path": "./themes/criticality-theme.json"
+                "path": "./themes/criticality-theme-mono-red.json"
             },
             {
                 "label": "Criticality Color",
                 "uiTheme": "vs-dark",
                 "path": "./themes/criticality-color-theme.json"
+            },
+            {
+                "label": "Criticality High Contrast",
+                "uiTheme": "hc-black",
+                "path": "./themes/criticality-high-contrast-theme.json"
             }
         ]
     },
