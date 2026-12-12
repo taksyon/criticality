@@ -10,9 +10,9 @@ base = json.load(open(f"{REPO}/themes/criticality-color-theme.json"))
 # ---------------------------------------------------------------- palettes
 DARK = dict(
     # surfaces: graphite moderator / vacuum vessel
-    bg="#16181f", bg2="#111318", bg3="#0d0f13", widget="#1b1e26",
-    line="#1f222b", hover="#22252f", inactiveSel="#262a35",
-    border="#2a2e3a", borderDim="#1f222b",
+    bg="#0f1015", bg2="#0b0c10", bg3="#08090c", term="#050608",
+    widget="#14161c", line="#181a21", hover="#1a1c24", inactiveSel="#1f222b",
+    border="#262a34", borderDim="#1a1c23",
     fg="#d0d5e0", fgBright="#f4f6fb", prop="#e3e7f0", desc="#8f97ab",
     muted="#4c5367", comment="#767e95", op="#8a92a8", tabInactive="#737b90",
     # nuclear-science accents
@@ -31,12 +31,13 @@ DARK = dict(
     warning="#ffd166", info="#5cb6ff", hint="#7ff0ff",
     added="#6ff2a4", link="#5cb6ff",
     focus="#ff5fc8", activeBorder="#ff5fc8",
-    ansiBlack="#16181f",
+    ansiBlack="#0f1015",
 )
 
 HC = dict(
     # grey vessel, pure black cursor line
-    bg="#27292f", bg2="#1f2126", bg3="#1a1b20", widget="#1a1b20",
+    bg="#1f2025", bg2="#18191d", bg3="#131417", term="#0a0a0c",
+    widget="#131417",
     line="#000000", hover="#00000066", inactiveSel="#ffffff1f",
     border="#9aa1b2", borderDim="#6c7385",
     fg="#f0f2f7", fgBright="#ffffff", prop="#ffffff", desc="#c3c9d6",
@@ -193,7 +194,7 @@ def colors(p, hc):
         "tab.hoverForeground": p["fg"],
         "tab.border": p["borderDim"],
         "tab.unfocusedActiveForeground": p["fg"],
-        "tab.unfocusedActiveBorderTop": p["accentDim"] if hc else "#5c1f47",
+        "tab.unfocusedActiveBorderTop": p["accentDim"] if hc else "#4a1839",
         "tab.activeModifiedBorder": p["number"],
         "breadcrumb.foreground": p["tabInactive"],
         "breadcrumb.focusForeground": p["fgBright"],
@@ -215,12 +216,12 @@ def colors(p, hc):
         "statusBarItem.remoteForeground": "#ffffff",
         "statusBarItem.errorForeground": p["error"],
         "statusBarItem.warningForeground": p["warning"],
-        "panel.background": p["bg2"],
+        "panel.background": p["term"],
         "panel.border": p["border"] if hc else p["border"],
         "panelTitle.activeForeground": A,
         "panelTitle.activeBorder": A,
         "panelTitle.inactiveForeground": p["tabInactive"],
-        "terminal.background": p["bg2"],
+        "terminal.background": p["term"],
         "terminal.foreground": p["fg"],
         "terminalCursor.foreground": A,
         "terminal.selectionBackground": a(p["func"], "55" if hc else "40"),
@@ -235,11 +236,11 @@ def colors(p, hc):
         "input.placeholderForeground": p["muted"],
         "inputOption.activeBorder": p["focus"],
         "inputOption.activeBackground": a(A, "30"),
-        "inputValidation.errorBackground": p["bg3"] if hc else "#2a1218",
+        "inputValidation.errorBackground": p["bg3"] if hc else "#1f0d12",
         "inputValidation.errorBorder": p["error"],
-        "inputValidation.warningBackground": p["bg3"] if hc else "#2a2414",
+        "inputValidation.warningBackground": p["bg3"] if hc else "#1f1a0d",
         "inputValidation.warningBorder": p["warning"],
-        "inputValidation.infoBackground": p["bg3"] if hc else "#122030",
+        "inputValidation.infoBackground": p["bg3"] if hc else "#0d1824",
         "inputValidation.infoBorder": p["info"],
         "dropdown.background": p["widget"],
         "dropdown.border": p["border"],
@@ -249,7 +250,7 @@ def colors(p, hc):
         "button.hoverBackground": "#c43a96" if hc else "#d64aa8",
         "button.secondaryBackground": p["bg3"] if hc else p["border"],
         "button.secondaryForeground": p["fgBright"],
-        "button.secondaryHoverBackground": "#ffffff1f" if hc else "#363b49",
+        "button.secondaryHoverBackground": "#ffffff1f" if hc else "#30343f",
         "checkbox.background": p["bg3"],
         "checkbox.border": p["border"] if hc else p["muted"],
         "checkbox.foreground": A,
@@ -344,7 +345,7 @@ def colors(p, hc):
 
 
 DARK_ANSI = dict(
-    Black="#16181f", Red="#ff5468", Green="#6ff2a4", Yellow="#ffd166",
+    Black="#0f1015", Red="#ff5468", Green="#6ff2a4", Yellow="#ffd166",
     Blue="#5cb6ff", Magenta="#ff5fc8", Cyan="#7ff0ff", White="#d0d5e0",
     BrightBlack="#6b7389", BrightRed="#ff8494", BrightGreen="#a3f8c5",
     BrightYellow="#ffe08a", BrightBlue="#8fd0ff", BrightMagenta="#ff8ad8",
@@ -473,4 +474,4 @@ for fname, title, pal, hc in [
     for role in ("fg", "comment", "op", "accent", "accentDim", "func", "type", "string",
                  "number", "corium", "escape", "ns", "error", "muted"):
         print(f"  {role:10} {pal[role]}  bg {ratio(pal[role], pal['bg']):5.2f}"
-              f"  line {ratio(pal[role], pal['line']):5.2f}")
+              f"  line {ratio(pal[role], pal['line']):5.2f}  term {ratio(pal[role], pal['term']):5.2f}")

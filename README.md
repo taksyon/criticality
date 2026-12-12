@@ -60,7 +60,7 @@ Both variants share the same base:
 
 | Name                | Hex       | Used for                                         |
 | ------------------- | --------- | ------------------------------------------------ |
-| Graphite moderator  | `#16181f` | Editor background                                |
+| Graphite moderator  | `#0f1015` | Editor background (terminal `#050608`)           |
 | Tokamak plasma      | `#ff5fc8` | Keywords, tags, Markdown headings, UI accent     |
 | Cooled plasma       | `#c94a9e` | Preprocessor directives, doc comment tags        |
 | Bremsstrahlung blue | `#5cb6ff` | Functions, methods, JSON/YAML keys, selection    |
@@ -73,7 +73,7 @@ Both variants share the same base:
 | SCRAM red           | `#ff5468` | Errors, git deleted                              |
 | Lead shielding      | `#767e95` | Comments                                         |
 
-**Criticality Fusion High Contrast** uses brighter versions of the Fusion colors on a grey background (`#27292f`), with a pure black highlight on the cursor line.
+**Criticality Fusion High Contrast** uses brighter versions of the Fusion colors on a grey background (`#1f2025`), with a pure black highlight on the cursor line.
 
 <!-- Update this table if you change any colors -->
 
