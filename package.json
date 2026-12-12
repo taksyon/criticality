@@ -34,6 +34,9 @@
         "cyberpunk",
         "cyber",
         "steel",
+        "fusion",
+        "high contrast",
+        "magenta",
         "c++",
         "rust"
     ],
@@ -53,6 +56,16 @@
                 "label": "Criticality High Contrast",
                 "uiTheme": "hc-black",
                 "path": "./themes/criticality-high-contrast-theme.json"
+            },
+            {
+                "label": "Criticality Fusion",
+                "uiTheme": "vs-dark",
+                "path": "./themes/criticality-fusion-theme.json"
+            },
+            {
+                "label": "Criticality Fusion High Contrast",
+                "uiTheme": "hc-black",
+                "path": "./themes/criticality-fusion-high-contrast-theme.json"
             }
         ]
     },

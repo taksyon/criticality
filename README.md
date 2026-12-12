@@ -56,6 +56,25 @@ Both variants share the same base:
 | Brass           | `#c9a36b` | Namespaces, Rust lifetimes                     |
 | Yellowcake      | `#e6d49a` | Strings, Markdown code (replaces `#afd6ff`)    |
 
+**Criticality Fusion** is a separate palette built around a tokamak, on a graphite background instead of OLED black:
+
+| Name                | Hex       | Used for                                         |
+| ------------------- | --------- | ------------------------------------------------ |
+| Graphite moderator  | `#16181f` | Editor background                                |
+| Tokamak plasma      | `#ff5fc8` | Keywords, tags, Markdown headings, UI accent     |
+| Cooled plasma       | `#c94a9e` | Preprocessor directives, doc comment tags        |
+| Bremsstrahlung blue | `#5cb6ff` | Functions, methods, JSON/YAML keys, selection    |
+| Tritium green       | `#6ff2a4` | Types, classes, type params, git added           |
+| Xenon lavender      | `#c4b5ff` | Strings, Markdown code                           |
+| Sodium D-line gold  | `#ffd166` | Numbers, constants, enum members, warnings       |
+| Corium orange       | `#ff8a50` | Macros, attributes, decorators, git conflicts    |
+| Cherenkov flash     | `#7ff0ff` | Escapes, regex, format specifiers                |
+| Trinitite           | `#8fb39a` | Namespaces, Rust lifetimes                       |
+| SCRAM red           | `#ff5468` | Errors, git deleted                              |
+| Lead shielding      | `#767e95` | Comments                                         |
+
+**Criticality Fusion High Contrast** uses brighter versions of the Fusion colors on a grey background (`#27292f`), with a pure black highlight on the cursor line.
+
 <!-- Update this table if you change any colors -->
 
 ## Feedback
